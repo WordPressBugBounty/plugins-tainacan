@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunktainacan=self.webpackChunktainacan||[]).push([[3434],{13434(a,e,n){n.r(e);var c=n(53198),d=n(57817);n(93780);const s=(0,n(66262).A)(d.A,[["render",c.X],["__scopeId","data-v-1d1d2e05"]]);n.d(e,["default",0,s])}}]);
