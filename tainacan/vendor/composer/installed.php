@@ -65,9 +65,9 @@
             'dev_requirement' => false,
         ),
         'phpoffice/phpspreadsheet' => array(
-            'pretty_version' => '5.8.1',
-            'version' => '5.8.1.0',
-            'reference' => 'd368eec97b371589068255c5b1e0edf0e4403bed',
+            'pretty_version' => '5.10.0',
+            'version' => '5.10.0.0',
+            'reference' => 'eb18727acf6b1f4cc67145a52ab04f9fd4c28d53',
             'type' => 'library',
             'install_path' => __DIR__ . '/../phpoffice/phpspreadsheet',
             'aliases' => array(),
